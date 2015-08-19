@@ -38,6 +38,7 @@ Grid Width | Time (s)
 
 **Hardware** Intel Core i7 4770 @ 3.40 GHz
 **Date** 08/19/2015
+
 Grid Width | Time (s)
 ---------- | ---------
 **8**      | _0.038443 s._
