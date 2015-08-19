@@ -1,5 +1,3 @@
-_Welcome to the gpu-SAC wiki!_
-
 In this section, GPU-SAC computational performance is detailed. The original benchmark includes grids of 
 * 8x8
 * 16x16
