@@ -23,7 +23,7 @@ Please, feel free to include your results as you prefer. **note** So that make p
 
 **Hardware** Nvidia Titan Black
 **Date** 08/19/2015
----------- | ---------
+
 Grid Width | Time (s)
 ---------- | ---------
 **8**      | _0.000683 s._
