@@ -1,6 +1,6 @@
 _Welcome to the gpu-SAC wiki!_
 
-In this section, GPU-SAC computational performance is detailed. The original benchmark included grids of 
+In this section, GPU-SAC computational performance is detailed. The original benchmark includes grids of 
 * 8x8
 * 16x16
 * 32x32
@@ -8,6 +8,14 @@ In this section, GPU-SAC computational performance is detailed. The original ben
 * 128x128
 * 265x256
 * 512x512 
+
+To benchmark the implementation, it is required to modify sac_define.h as
+
+```C
+#define RANDOMRAIN 1
+#define SILENTMODE 1
+```
+
 
 Please, feel free to include your results as you prefer. **note** So that make possible evolution tracking, not only hardware but also date of the test may be included.
 
