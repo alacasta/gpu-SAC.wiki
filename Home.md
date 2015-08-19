@@ -31,6 +31,6 @@ Please, feel free to include your results as you prefer. **note** So that make p
 * **16** _0.146377 s._
 * **32** _0.589446 s._
 * **64** _2.347642 s._
-* **128** _9.469161 s. _
+* **128** _9.469161 s._
 * **256** _38.111941 s._
 * **512** _167.740118 s._
